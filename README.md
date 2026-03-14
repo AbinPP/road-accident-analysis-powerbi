@@ -26,3 +26,6 @@ Accident dataset containing information about location, time, weather conditions
 
 ## Author
 Abin P P
+
+## Dashboard Preview
+![Dashboard](dashboard.png)
